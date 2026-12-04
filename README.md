@@ -37,14 +37,6 @@ A complete blog website with a frontend and a backend — a simple, practical co
 
 ### Diagrams
 
-| Use Case Diagram | Architecture |
-| --- | --- |
-| ![Use Case Diagram](images/01-use-case-diagram.png) | ![Architecture](images/02-architecture.png) |
-
-| Class Diagram | Sequence Diagram |
-| --- | --- |
-| ![Class Diagram](images/03-class-diagram.png) | ![Sequence Diagram](images/04-sequence-diagram.png) |
-
 | Activity Diagram | ER Diagram |
 | --- | --- |
 | ![Activity Diagram](images/05-activity-diagram.png) | ![ER Diagram](images/06-er-diagram.png) |
